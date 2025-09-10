@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+  }
+  body {
+    font-family:  "Montserrat", sans-serif;
+  }
+  nav {
+    background: #cf4826;
+    height: 80px;
+    width: 100%;
+    position: relative;
+     
+  }
+  label.logo {
+    color: white;
+    font-size: 25px;
+    
+    padding: 0 20px;
+    font-weight: bold;
+   
+    margin-bottom: 10px;
+  }
+  nav ul {
+    float: right;
+    margin-right: 20px;
+  }
+  nav ul li {
+    display: inline-block;
+    line-height: 80px;
+    margin: 0 5px;
+  }
+  nav ul li a {
+    color: white;
+    font-size: 17px;
+    padding: 7px 13px;
+    border-radius: 3px;
+    text-transform: uppercase;
+  }
+img{
+    padding-bottom: 0px;
+    padding-left: 6px;
+    padding-top: 3px;
+}
+.div1{
+    
+    background: url("../images/acc2.jpg") no-repeat center center; /* Centrer l'image */
+    background-size: cover;/* L'image couvre toute la div */
+    height: 80vh;
+      /* Ou une hauteur fixe si souhaité */
+    
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: #f9f9f9;
+    width: 80%;
+    margin: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+     
+    
+    
+}
+a.title{
+    padding-top: 100px;
+    font-size: 40px;
+    color: rgb(255, 255, 255);
+    text-align: left;
+    font-weight: bold;
+    opacity: 0; /* Initialement transparent */
+    animation: fadeIn 3s ease-in-out forwards;
+    cursor: pointer;
+    
+
+}
+ 
+.title_left.div2{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+ 
+ 
+
+/* Style pour le titre */
+.title_left {
+    flex: 1;
+    margin-right: 20px;
+     
+}
+
+.title {
+    font-size: 35px;
+    font-weight: bold;
+    color: #ffffff;
+    line-height: 1.5;
+    
+    white-space: pre-line; /* Maintient les sauts de ligne */
+}
+
+#div2{
+   margin-left: 122px;
+   margin-right: 122px;
+   margin-top: 50px;
+  border:  #cf4826 solid;
+  border-radius: 10px;
+}
+ 
+
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0; /* Départ transparent */
+    }
+    to {
+        opacity: 1; /* Arrivée visible */
+    }
+}
+form {
+   margin: 20px;
+  display: flex;          /* Utiliser Flexbox */
+  flex-direction: column;
+   gap: 20px;
+}
+
+h1{
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+}
+label{
+  font-size: 18px;
+  color: #474545;
+  font-weight: bold;
+   
+  padding-inline-start: 5px;
+}
+p{
+  font-size: 18px;
+  color: rgb(209, 43, 43);
+  font-weight: bold;
+  padding-left: 5px;
+}
+#c {
+   align-content: center;
+   padding: 20px;
+}
+
+button {
+  background-color: #cf4826; /* Couleur de fond */
+  color: white; /* Couleur du texte */
+  padding: 12px 24px; /* Espacement interne */
+  margin-top: 20px; /* Espace au-dessus */
+  width: 200px; /* Largeur fixe */
+  font-size: 16px; /* Taille de la police */
+  border: none; /* Pas de bordure */
+  border-radius: 8px; /* Coins arrondis */
+  cursor: pointer; /* Curseur en forme de main */
+  transition: background-color 0.3s, transform 0.3s; /* Transition pour l’effet */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombre */
+}
+
+button:hover {
+  background-color: #c9873f; /* Couleur au survol */
+  transform: translateY(-2px); /* Légère élévation au survol */
+}
+
+button:active {
+  background-color: #b37436; /* Couleur au clic */
+  transform: translateY(2px); /* Enfoncement au clic */
+}
+#c{
+  margin-top: 0px;
+}
+
+.div3{
+  margin-left: 122px;
+  margin-right: 122px;
+  margin-top: 50px;
+ border:  #cf4826 solid;
+ border-radius: 10px;
+}
+.input-container{
+  margin-top: 12px;
+}
+
+.btn-custom {
+  background-color: #cf4826 !important; /* Couleur de fond */
+  color: rgb(255, 255, 255) !important; /* Couleur du texte */
+  padding: 12px 24px; /* Espacement interne */
+  margin-top: 20px; /* Espace au-dessus */
+  width: 200px; /* Largeur fixe */
+  font-size: 16px; /* Taille de la police */
+  border: none; /* Pas de bordure */
+  border-radius: 8px; /* Coins arrondis */
+  cursor: pointer; /* Curseur en forme de main */
+  transition: background-color 0.3s, transform 0.3s; /* Transition pour l’effet */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Ombre */
+}
+
+.btn-custom:hover {
+  background-color: #c9873f !important; /* Couleur au survol */
+  transform: translateY(-2px); /* Légère élévation au survol */
+}
+
+.btn-custom:active {
+  background-color: #b37436 !important; /* Couleur au clic */
+  transform: translateY(2px); /* Enfoncement au clic */
+}

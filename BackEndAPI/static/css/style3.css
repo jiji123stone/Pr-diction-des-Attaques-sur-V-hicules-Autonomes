@@ -1,0 +1,128 @@
+/* font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+    font-family: 'Poppins', sans-serif;
+}
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    
+}
+header nav{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+ 
+header nav .menu{
+    display: flex;
+    align-items: center;
+}
+nav .menu a{
+    color: #fff;
+    margin-left: 30px;
+    font-weight: bold;
+    position: relative;
+}
+nav .menu a::after{
+    content: '';
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #dd0707;
+    transition: 0.4s;
+}
+nav .menu a:hover::after{
+    width: 100%;
+}
+nav .social a i{
+    color: #fff;
+    font-size: 22px;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+nav .social a i:hover{
+    transform: scale(1.3);
+    color: #dd0707;
+}
+
+
+.div3{
+    margin-top: 50px;
+}
+
+.hero{
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('/static/images/acc2.jpg');
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a{
+    text-decoration: none;
+}
+
+.div3 h4{
+    color: #dd0707;
+    font-size: 40px;
+    margin:0px;
+    justify-content: center;
+    align-items: center;
+     
+
+}
+
+label{
+    color: #e9e9e9
+    ;
+    font-weight: bold;
+    margin: 5px
+;
+}
+input {
+    border-radius: 5%;
+    color: #000;
+    background-color: #ffffff;  /* Exemple de couleur de fond (gris clair) */
+}
+
+button {
+    color: #f5f8f7; /* Couleur du texte */
+    background-color: #dd0707; /* Couleur de fond rouge */
+    width: 150px; /* Largeur du bouton */
+    height: 35px; /* Hauteur du bouton */
+    font-weight: bold;
+    border: none; /* Supprimer les bordures */
+    border-radius: 5px; /* Coins arrondis */
+    font-size: 16px; /* Taille de police */
+    cursor: pointer; /* Changer le curseur au survol */
+}
+
+p{
+    text-align: start;
+    font-weight: bold;
+    color: #e9e9e9;
+    margin-top: 20px;
+    padding: 5px;
+}
+
+.R{
+  margin-top: 20px;
+  height: 30px;
+
+  box-shadow: 4px 4px 10px rgba(38, 222, 24, 0.5); 
+}
+

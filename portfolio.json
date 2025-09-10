@@ -1,0 +1,7 @@
+{
+  "title": "Application de Prédiction des Attaques sur Véhicules Autonomes",
+  "description": "Plateforme de cybersécurité qui utilise l'intelligence artificielle pour prédire et détecter différentes attaques visant les véhicules autonomes, telles que le GPS Spoofing et les intrusions sur le bus CAN. L'application permet de surveiller en temps réel les données des capteurs et de signaler les comportements suspects.",
+  "technologies": ["React", "Flask", "Python", "Scikit-learn", "Pandas", "Pickle"],
+  "videoEmbedUrl": "https://www.youtube.com/embed/w06ClT3DS9g",
+  "liveUrl": "https://www.monsite.com/autonomous-cybersecurity-demo"
+}
